@@ -2,6 +2,7 @@ package qSpiders;
 
 public class Demo {
 public static void main(String[] args) {
-	System.out.println("Hi");
+	Laptop l = new Laptop("Mac",100000,36,"Intel i5",120);
+	System.out.println(l.c.cores);
 }
 }

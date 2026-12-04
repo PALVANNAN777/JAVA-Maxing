@@ -1,5 +1,5 @@
 package qSpiders;
-
+//Lazy Instantiation 
  class Bag {
 	String brand;
 	int price;

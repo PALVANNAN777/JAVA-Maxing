@@ -1,5 +1,5 @@
 package qSpiders;
-
+//Early Instantiantion
 public class Laptop {
 	String brand;
 	int price;

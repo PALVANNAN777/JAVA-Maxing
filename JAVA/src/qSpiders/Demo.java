@@ -1,5 +1,5 @@
 package qSpiders;
-
+//Used to run main methods
 public class Demo {
 public static void main(String[] args) {
 //	Laptop l = new Laptop("Mac",100000,36,"Intel i5",120);

@@ -1,5 +1,5 @@
 package qSpiders;
-
+//Finding Nth Prime Number
 public class NthPrime {
 	public static int Prime(int num) {
 		int count = 0;

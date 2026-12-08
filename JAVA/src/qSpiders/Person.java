@@ -65,12 +65,14 @@ class Employee1 extends Person{
 	}
 }
 
-class Main1{
-	public static void main(String[] args) {
-		Person p = new Person("Pal",20);
-		System.out.println(p.getName());
-	}
-}
+
+
+//public class Main {
+//	public static void main(String[] args) {
+//		Person p = new Person("Pal",20);
+//		System.out.println(p.getName());
+//	}
+//}
 
 
 

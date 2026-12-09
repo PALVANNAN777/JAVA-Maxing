@@ -8,7 +8,6 @@ public class SecondLargestNumber {
 			if(nums[i] > largest ) {
 				slargest = largest;
 				largest = nums[i];
-				
 			}
 			else if(nums[i] < largest && nums[i] > slargest) {
 				slargest = nums[i];

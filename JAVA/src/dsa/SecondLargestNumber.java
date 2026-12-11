@@ -18,7 +18,7 @@ public class SecondLargestNumber {
 	}
 	
 	public static void main(String[] args) {
-		int[] arr = { 1 , 7, 7, 7, 7 ,7};
+		int[] arr = { 1 , 7, 4, 7, 7 ,7};
 		System.out.println(secondLargestNumber(arr));
 	}
 

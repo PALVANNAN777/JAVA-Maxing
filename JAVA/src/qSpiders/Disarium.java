@@ -1,5 +1,6 @@
 package qSpiders;
-
+/*Disarium Num is a number where the sum of its digit , each 
+raised to the power of its position equals the number itself.*/
 public class Disarium {
 	
 	public static boolean isDisarium(int num) {
@@ -9,6 +10,7 @@ public class Disarium {
 		while(num != 0) {
 			int digit = num % 10;
 			int pow = power(digit , position--);
+			//int pow = (int) Math.pow(digit , position--);  #pow returns in double , So we are type casting it to int.
 			sum += pow;
 			num /= 10;
 		}
@@ -35,7 +37,7 @@ public class Disarium {
 	
 	
 	public static void main(String[] args) {
-		System.out.println(isDisarium(90));
+		System.out.println(isDisarium(89));
 	}
 	
 

@@ -15,14 +15,26 @@ package qSpiders;
 //}
 //}
 
-interface Wish{
+//interface Wish{
+//	
+//}
+//
+//class Wish2 implements Wish{
+//	int a = 234234;
+//	
+//}
+
+abstract class Wish{
+	abstract void drive();
+}
+class Wish2 extends Wish{
+void drive() {
+	System.out.println("I wish for peace");
+}
 	
 }
 
-class Wish2 implements Wish{
-	int a = 234234;
-	
-}
+
 //
 //class Ref implements Wish{
 //	 public static void main(String[] args) {

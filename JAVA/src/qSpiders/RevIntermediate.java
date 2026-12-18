@@ -34,7 +34,7 @@ public class RevIntermediate {
 	}
 	
 	public static void main(String args[]){
-		int n = 1234;
+		int n = 123456;
 		System.out.println(Swap(n));
 		
 	}

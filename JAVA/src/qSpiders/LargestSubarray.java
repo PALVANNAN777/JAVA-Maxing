@@ -1,5 +1,5 @@
 package qSpiders;
-
+//Largest SubString
 public class LargestSubarray {
 	public static void largestSubarray(String str) {
 		int max = 0;
@@ -18,7 +18,8 @@ public class LargestSubarray {
 	System.out.println("The maximum subarray length is "+ max);
 	}
 	public static void main(String[] args) {
-		String str = "abcbdc";
+		//String str = "abcbdc";
+		String str = "abcbefdfefg";
 		largestSubarray(str);
 	}
 }

@@ -9,15 +9,15 @@ public class StrCapitalise {
 			if(ch>=97 && ch <= 122) {
 				ch -= 32;
 			}
-			String res = ch + str.substring(1);
-			arr[i] = word;  //Error
+			String res = ch + word.substring(1);
+			arr[i] = res;  
 		}
-		String and = String.join(" ", arr); //Error
-		return and;
+		String ans = String.join(" ", arr); 
+		return ans;
 	}
 	
 	public static void main(String[] args) {
-		 String str = "hello This is class";
+		 String str = "hello This is titan";
 		 System.out.println(swapFirstChar(str));
 		
 	}

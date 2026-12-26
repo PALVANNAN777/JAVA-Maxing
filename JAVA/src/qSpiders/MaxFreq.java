@@ -5,7 +5,7 @@ public class MaxFreq {
 	public static void MaximumFreq(String str) {
 		boolean[] vis = new boolean[str.length()];
 		int max = 0;
-		char maxchar = '\u0000';
+		char maxchar = '\u0000'; //The unicode null value , whose numerical value is 0.
 		for(int i = 0; i< str.length(); i++) {
 			int count = 1;
 			char ch = str.charAt(i);
@@ -15,7 +15,7 @@ public class MaxFreq {
 					count++;
 					vis[j]= true;
 				}
-				//else break;
+				else break;
 			}
 			if(count > max) {
 				max = count;
@@ -25,7 +25,7 @@ public class MaxFreq {
 		System.out.println("Max frequency "+maxchar);
 	}
 	public static void main(String[] args) {
-		String str = "abbcabddddda";
+		String str = "abbbaacddefaa";
 		MaximumFreq(str);
 	}
 

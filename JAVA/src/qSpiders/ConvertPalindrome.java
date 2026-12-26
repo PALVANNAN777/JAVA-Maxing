@@ -25,7 +25,7 @@ public class ConvertPalindrome {
 	}
 	
 	public static void main(String[] args) {
-		System.out.println(countSteps(87));
+		System.out.println(countSteps(68));
 	}
 
 }
